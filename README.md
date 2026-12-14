@@ -2,6 +2,12 @@
 
 A CNN built with TensorFlow/Keras that recognises four facial emotions: **angry**, **happy**, **sad** and **surprise**. A Streamlit web app lets you take a photo with your camera or upload a saved image. The app finds each face, draws a box around it and shows how likely each emotion is.
 
+## Dataset
+
+[Human Emotions Dataset with Real-World Images](https://www.kaggle.com/datasets/tasneembinmahmood/human-emotions-dataset-with-real-world-images) on Kaggle.
+
+This project uses four of its classes: `angry`, `happy`, `sad` and `surprise` (21,580 images). The dataset is not in this repository. Download it from Kaggle and put one folder per class inside `Datasets/`, as shown below.
+
 ## Project structure
 
 ```
@@ -54,7 +60,7 @@ Press `Ctrl+C` in the terminal to stop the app.
 
 ## Train the model
 
-1. Put the images in `Datasets/<class name>/`, one folder per emotion.
+1. Download the [dataset](https://www.kaggle.com/datasets/tasneembinmahmood/human-emotions-dataset-with-real-world-images) and put the images in `Datasets/<class name>/`, one folder per emotion.
 2. Open `Notebook/TrainModel.ipynb` and run all cells. It uses an 80/20 train/validation split, 128×128 RGB images and one-hot labels.
 3. Save the model to `Model/EmotionModel.keras`:
 
