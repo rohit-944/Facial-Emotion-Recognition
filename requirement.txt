@@ -1,0 +1,11 @@
+# Python 3.10
+# TensorFlow 2.10 needs protobuf < 3.20, which is why streamlit is pinned to 1.22.0
+tensorflow-cpu==2.10.0
+tensorflow-directml-plugin==0.4.0.dev230202  # optional: GPU training on Windows (AMD/Intel/NVIDIA via DirectML)
+numpy==1.23.5
+opencv-python==4.11.0.86
+protobuf==3.19.6
+streamlit==1.22.0
+
+# For running Notebook/TrainModel.ipynb
+ipykernel
